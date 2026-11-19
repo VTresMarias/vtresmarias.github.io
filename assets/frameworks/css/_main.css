@@ -60,7 +60,7 @@ button {
   font-family: inherit;
   font-weight: 600;
   font-style: italic;
-  font-size: medium;
+  font-size: inherit;
   text-align: center;
   text-decoration: none;
   display: block;
