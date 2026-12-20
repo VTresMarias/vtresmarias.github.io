@@ -42,7 +42,7 @@ window.onYouTubeIframeAPIReady = () => {
 };
 
 window.createYouTubePlayer = (containerId, videoId, options = {}) => {
-  const container = document.getElementById(containerId);
+  const container = document.querySelector(`#${containerId}`);
   if (!container) {
     throw new Error(`YouTube player container "${containerId}" was not found.`);
   }

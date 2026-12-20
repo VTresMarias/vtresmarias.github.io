@@ -1,0 +1,9 @@
+.blogNoticeAgaChuu {
+  background-color: #3d374c;
+  color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  -webkit-filter: drop-shadow(6px 6px 8px #3d374c80);
+  filter: drop-shadow(6px 6px 8px #3d374c80);
+  & * { margin: 0 !important; }
+}

@@ -39,6 +39,15 @@ h1 {
   text-align: center;
 }
 
+code {
+  font-family: "Cascadia Code", monospace;
+  font-size: inherit;
+  color: inherit;
+  background-color: color-mix(in srgb, currentColor 12.5%, transparent);
+  padding: 0.375rem;
+  border-radius: 0.375rem;
+}
+
 .emoji {
   display: inline !important;
   font-style: normal !important;
@@ -80,7 +89,10 @@ button:hover {
   color: #3d374c;
 }
 
-a { text-decoration: underline; }
+a {
+  cursor: pointer !important;
+  text-decoration: underline;
+}
 a:link, a:visited { color: #3d374c; }
 a:hover { color: #786d97; }
 a:active { color: #dcc6bb; }
