@@ -127,7 +127,7 @@ function albumSel(num) {
             </p>
             <br>
             <p><b><i>
-              this album releases on the 4th Anniversary of the Collective -- 27 Dec 2026.
+              this album releases on 1 Jan 2027.
             </i></b></p>
             <br>
             <div class="songSelect">
