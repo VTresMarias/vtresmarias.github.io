@@ -80,7 +80,7 @@
       <!-- <span class="material-symbols-rounded" title="listen to the official anthem of the Marias -- Maria (2026 Orchestral Ver.)!!" onclick="{  }">music_note</span> -->
       <span class="material-symbols-rounded" title="explore #AgaCosplay" onclick="{ window.open('/redirect/AgaCosplay'); }">photo_library</span>
       <span class="material-symbols-rounded" title="visit the VTuber Collective" onclick="{ window.open('/'); }">spa</span>
-      <span class="material-symbols-rounded" title="close panel" onclick="{ panelClose(); }">close</span>
+      <span id="vtmBtn" class="material-symbols-rounded" title="close panel" onclick="{ panelClose(); }">close</span>
     </div>
     <header> <!-- desktop header -->
       <img id="vtmLogoHead" src="/assets/images/subcollective/cosmaria/cosmaria_logo.png" alt="コスプレのマリア💐 (Cosplay Marias)">
@@ -89,7 +89,7 @@
         <!-- <span class="material-symbols-rounded" title="the Inauguration Ceremony 2026 has commenced!!💐" onclick="{ window.open('https://youtu.be/5fFHeOJAmrI'); }">celebration</span> -->
         <!-- <span class="material-symbols-rounded" title="listen to the official anthem of the Marias -- Maria (2026 Orchestral Ver.)!!" onclick="{  }">music_note</span> -->
         <span class="material-symbols-rounded" title="explore #AgaCosplay" onclick="{ window.open('/redirect/AgaCosplay'); }">photo_library</span>
-        <span class="material-symbols-rounded" title="visit the VTuber Collective" onclick="{ window.open('/'); }">spa</span>
+        <span id="vtmBtn" class="material-symbols-rounded" title="visit the VTuber Collective" onclick="{ window.open('/'); }">spa</span>
       </div>
       <div isMobile class="urlRefs">
         <span class="material-symbols-rounded" title="Open Panel" onclick="{ panelOpen(); }">menu</span>
@@ -139,11 +139,11 @@
         </i></p>
       </div> -->
     </div>
-    <div class="cosMatsuriTease">
+    <div class="cosMatsuriTease" style="display: block;">
       <div class="innerTxt">
         <img src="/assets/images/subcollective/cosmaria/logos/CosplayMatsuri.png" alt="">
         <br>
-        <h2 style="font-style: italic">
+        <!-- <h2 style="font-style: italic">
           are you ready for the Sub-Collective's 2nd Anniversary?
         </h2>
         <br>
@@ -164,7 +164,19 @@
           <b>see you this Wed, 30 Dec 2026!!</b>
         </p>
         <br>
-        <button onclick="{ window.open('https://www.ticketmax.ph/events/cosplay-matsuri-2026-day-3-pass'); }">buy tickets here</button>
+        <button onclick="{ window.open('https://www.ticketmax.ph/events/cosplay-matsuri-2026-day-3-pass'); }">buy tickets here</button> -->
+        <h2 style="font-style: italic">CSM is celebrating its 2nd anniversary!!💐</h2>
+        <br>
+        <p>
+          the Marias' Cosplay Sub-Collective is entering a new year full of promising
+          breakthroughs with the new members!!
+        </p>
+        <br>
+        <p>
+          as we push forward, let's reflect on what makes the Sub-Collective different
+          from the others, and how its members find ways to be uniquely amazing in their
+          chosen field.
+        </p>
       </div>
     </div>
     <div class="frontText" style="background-image: url('/assets/images/subcollective/cosmaria/cosplay/20260104_191658.jpg');">
@@ -260,6 +272,33 @@
               accept the fact that her 'motherly' figure is now being put to the test -- as
               she is to welcome new members that she will be taking care of for many years
               to come..
+            </p>
+            <br>
+          </div>
+          <br>
+          <div class="clspBtn">
+            <p>chapter 2: Apart, Together</p>
+            <span>unveiled 30 Dec 2026</span>
+          </div>
+          <div class="clspCont">
+            <br>
+            <p>
+              sometimes, some of the beloved Cosplay Marias are unable to make their own
+              mark as circumstances prevent them to. sometimes they do, but situated far
+              away from home.
+            </p>
+            <br>
+            <p>and in most cases, they never got the reunion that they deserve.</p>
+            <br>
+            <p>
+              the Incumbent First CSM🍃💐 continues to ponder on that thought as she looks
+              for more ways to make her mark in the field of her choosing, but there's one
+              philosophy that she strongly believes in:
+            </p>
+            <br>
+            <p>
+              that no matter what circumstances each one of them will face, she can be sure
+              that they will always remain together -- a CosMaria💐 at heart.
             </p>
             <br>
           </div>
@@ -429,13 +468,13 @@
         </p>
         <br><br>
         <div csmMistresses class="csmLineup">
-          <div style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+          <div style="grid-template-columns: repeat(3, minmax(0, 1fr));">
             <div class="csmProfiler" onclick="{ csmPrfl('MistressesOfCSM', 1, 'LiaB'); }">
               <img class="csmImg_LiaB" src="" alt="">
               <div style="padding: 0 1.5rem;">
                 <h2 csmName>Lia B.</h2>
                 <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
-                <p><i>introduced 30 Dec 2025</i></p>
+                <p><i>ascended 30 Dec 2025</i></p>
               </div>
             </div>
             <div class="csmProfiler" onclick="{ csmPrfl('MistressesOfCSM', 2, 'Sonica'); }">
@@ -443,7 +482,15 @@
               <div style="padding: 0 1.5rem;">
                 <h2 csmName>Sonica</h2>
                 <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
-                <p><i>introduced 30 Dec 2025</i></p>
+                <p><i>ascended 30 Dec 2025</i></p>
+              </div>
+            </div>
+            <div class="csmProfiler" onclick="{ csmPrfl('MistressesOfCSM', 3, 'Asagi'); }">
+              <img class="csmImg_Asagi" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Asagi</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>ascended 30 Dec 2026</i></p>
               </div>
             </div>
           </div>
@@ -469,7 +516,7 @@
                 <p><b><i>the Fourth CosMaria💐</i></b></p>
                 <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
                 <p><i>unveiled 4 May 2024</i></p>
-                <p><i>introduced 4 Jan 2026</i></p>
+                <p><i>ascended 4 Jan 2026</i></p>
               </div>
             </div>
             <div class="csmProfiler" onclick="{ csmPrfl('CosMarias', 6, 'Shira'); }">
@@ -479,7 +526,7 @@
                 <p><b><i>the Sixth CosMaria💐</i></b></p>
                 <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
                 <p><i>unveiled 3 Dec 2025</i></p>
-                <p><i>introduced 4 Jan 2026</i></p>
+                <p><i>ascended 4 Jan 2026</i></p>
               </div>
             </div>
           </div>
@@ -595,7 +642,72 @@
         <div csmApprBatch3 class="csmLineup">
           <h2>Batch 3</h2>
           <br>
-          <p><i>unveiling soon.. (30 Dec 2026)</i></p>
+          <div style="grid-template-columns: repeat(4, minmax(0, 1fr));">
+            <div class="csmProfiler" onclick="{ csmPrfl('Apprentices', 14, 'Teelo'); }">
+              <img class="csmImg_Teelo" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Teelo</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>introduced 30 Dec 2026</i></p>
+              </div>
+            </div>
+            <div class="csmProfiler" onclick="{ csmPrfl('Apprentices', 15, 'LolWhxt'); }">
+              <img class="csmImg_LolWhxt" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Caelis</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>introduced 30 Dec 2026</i></p>
+              </div>
+            </div>
+            <div class="csmProfiler" onclick="{ csmPrfl('Apprentices', 16, 'Runoa'); }">
+              <img class="csmImg_Runoa" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Runoa</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>introduced 30 Dec 2026</i></p>
+              </div>
+            </div>
+            <div class="csmProfiler" onclick="{ csmPrfl('Apprentices', 17, 'Bevvie'); }">
+              <img class="csmImg_Bevvie" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Bevvie</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>introduced 30 Dec 2026</i></p>
+              </div>
+            </div>
+            <div class="csmProfiler" onclick="{ csmPrfl('Apprentices', 18, 'BunnyLvx'); }">
+              <img class="csmImg_BunnyLvx" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Bunny</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>introduced 30 Dec 2026</i></p>
+              </div>
+            </div>
+            <div class="csmProfiler" onclick="{ csmPrfl('Apprentices', 19, 'Keileen'); }">
+              <img class="csmImg_Keileen" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Keileen</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>introduced 30 Dec 2026</i></p>
+              </div>
+            </div>
+            <div class="csmProfiler" onclick="{ csmPrfl('Apprentices', 20, 'HaryuC'); }">
+              <img class="csmImg_HaryuC" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Haryu</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>introduced 30 Dec 2026</i></p>
+              </div>
+            </div>
+            <div class="csmProfiler" onclick="{ csmPrfl('Apprentices', 21, 'Ingrid'); }">
+              <img class="csmImg_Ingrid" src="" alt="">
+              <div style="padding: 0 1.5rem;">
+                <h2 csmName>Ingrid</h2>
+                <div style="width: 100%; height: calc(1.5rem * 0.5);"></div> <!-- csm spacer -->
+                <p><i>introduced 30 Dec 2026</i></p>
+              </div>
+            </div>
+          </div>
         </div>
         <div style="width: 100%; height: calc(15rem - calc(15rem / 3));"></div> <!-- spacer -->
         <h1>our Transparency Report</h1>

@@ -218,13 +218,69 @@ function certInit() {
           "Mother Agatha, the First Maria🍃",
           "30 Dec 2025"
         );
-        // case "000000021": return showDetails(
-        //   ref,
-        //   "Certificate of Introduction",
-        //   "Teelo, Apprentice to the CosMarias",
-        //   "Mother Agatha, the First Maria🍃",
-        //   "30 Dec 2026"
-        // );
+        case "000000021": return showDetails(
+          ref,
+          "Certificate of Introduction",
+          "Teelo, Apprentice to the CosMarias",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
+        case "000000022": return showDetails(
+          ref,
+          "Certificate of Introduction",
+          "Caelis, Apprentice to the CosMarias",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
+        case "000000023": return showDetails(
+          ref,
+          "Certificate of Introduction",
+          "Runoa, Apprentice to the CosMarias",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
+        case "000000024": return showDetails(
+          ref,
+          "Certificate of Introduction",
+          "Bevvie, Apprentice to the CosMarias",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
+        case "000000025": return showDetails(
+          ref,
+          "Certificate of Introduction",
+          "Bunny, Apprentice to the CosMarias",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
+        case "000000026": return showDetails(
+          ref,
+          "Certificate of Introduction",
+          "Keileen, Apprentice to the CosMarias",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
+        case "000000027": return showDetails(
+          ref,
+          "Certificate of Introduction",
+          "Haryu, Apprentice to the CosMarias",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
+        case "000000028": return showDetails(
+          ref,
+          "Certificate of Introduction",
+          "Ingrid, Apprentice to the CosMarias",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
+        case "000000029": return showDetails(
+          ref,
+          "Certificate of Ascension",
+          "Asagi, Mistress of CosMarias👙",
+          "Mother Agatha, the First Maria🍃",
+          "30 Dec 2026"
+        );
         default: return certInvalid(ref);
       }
     case "CSMBCN":

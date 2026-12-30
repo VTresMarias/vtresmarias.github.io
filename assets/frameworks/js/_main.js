@@ -47,23 +47,57 @@ function init() {
     });
   }).observe(document.body, { childList: true, characterData: true, subtree: true });
 
-  // init nextgen loader (the segoeLoaders Project)
-  const segoeLdrrrr = document.createElement("script");
-  segoeLdrrrr.src = "https://cdn.jsdelivr.net/gh/thebelovedmoon/segoeLoaders@rebuild/assets/js/segoeLoaders.js";
-  segoeLdrrrr.type = "text/javascript";
-  segoeLdrrrr.onload = () => {
-    if (typeof window.segoeLdrs === "function") { window.segoeLdrs(".segLdrTrial"); }
-  };
-  document.head.appendChild(segoeLdrrrr);
+  const qrRequired = document.body.dataset.requiresqr == "true";
+  let initialized = false;
 
   const finishInit = () => {
+    if (initialized) { return; }
+    initialized = true;
     pageInit(); // pageInit() args
     removeSplash();
     cookieDetect();
   };
 
+  // init nextgen loader (the segoeLoaders Project)
+  const spinner = document.querySelector(".segLdrTrial");
+  if (spinner) {
+    const segoeLoader = document.createElement("script");
+    segoeLoader.src = "https://cdn.jsdelivr.net/gh/thebelovedmoon/segoeLoaders@rebuild/assets/js/segoeLoaders.js";
+    segoeLoader.onload = () => {
+      if (typeof window.segoeLdrs !== "function") {
+        console.error("segoeLoaders loaded without exposing segoeLdrs.");
+        return;
+      }
+
+      if (!document.fonts || typeof document.fonts.load !== "function") {
+        console.error("Font loading is unavailable; skipping the segoeLoaders spinner.");
+        return;
+      }
+
+      const fontProbe = spinner.dataset.spinnerversion === "1" ? "\uE052" : "\uE100";
+      document.fonts.load('5rem "Segoe Boot Semilight"', fontProbe).then(
+        fontFaces => {
+          if (fontFaces.length === 0) {
+            console.error("The segoeLoaders font did not load; skipping the spinner.");
+            return;
+          }
+
+          window.segoeLdrs(".segLdrTrial");
+          spinner.classList.add("isReady");
+        },
+        error => {
+          console.error("Failed to load the segoeLoaders font.", error);
+        },
+      );
+    };
+    segoeLoader.onerror = () => {
+      console.error("Failed to load segoeLoaders.");
+    };
+    document.head.appendChild(segoeLoader);
+  }
+
   // QRCODE GENERATOR, load only if there's data-requiresqr in body
-  if (document.body.dataset.requiresqr == "true") {
+  if (qrRequired) {
     const qrRequires = document.createElement("script");
     qrRequires.src = "https://cdn.jsdelivr.net/npm/qrcode_js/qrcode.min.js";
     qrRequires.type = "text/javascript";
@@ -73,7 +107,6 @@ function init() {
   }
 
   finishInit();
-  
 }
 
 function removeSplash() {
@@ -85,4 +118,12 @@ function removeSplash() {
       setTimeout(() => { document.querySelector("#loadBlock").remove(); }, 1250);
     }, 1250);
   }, 1250);
+}
+
+function panelOpen() { document.querySelector("#mobileNav").setAttribute("style", "transform: initial;"); }
+function panelClose() { document.querySelector("#mobileNav").setAttribute("style", "transform: translateY(-15rem);"); }
+
+function navBtnHide(lbl) {
+  let format = ["desktop", "mobile"];
+  for (let v = 0; v < format.length; v++) { document.querySelector(`#btn-${lbl}-${format[v]}`).setAttribute("style", "display: none;"); }
 }

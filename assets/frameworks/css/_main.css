@@ -118,3 +118,5 @@ html {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+#vtmBtn:hover { color: #008080 !important; }

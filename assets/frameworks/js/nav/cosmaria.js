@@ -772,7 +772,7 @@ function csmPrfl(unit, pos, csmNm) {
                 <h1>Lia B.</h1>
                 <p><b><i>Mistress of CSM👙</i></b></p>
                 <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
-                <p><i>introduced 30 Dec 2025</i></p>
+                <p><i>ascended 30 Dec 2025</i></p>
                 <br>
                 <div class="csmSocials" style="display: none;">
                   <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
@@ -825,7 +825,7 @@ function csmPrfl(unit, pos, csmNm) {
                 <h1>Sonica</h1>
                 <p><b><i>Mistress of CSM👙</i></b></p>
                 <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
-                <p><i>introduced 30 Dec 2025</i></p>
+                <p><i>ascended 30 Dec 2025</i></p>
                 <br>
                 <div class="csmSocials" style="display: none;">
                   <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
@@ -873,6 +873,59 @@ function csmPrfl(unit, pos, csmNm) {
           });
           new QRCode(document.querySelector(".csmPrfQR2"), {
             text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000012`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
+        case 3:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Asagi</h1>
+                <p><b><i>Mistress of CSM👙</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>ascended 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000029</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000029`,
             colorDark: "#3d374c",
             colorLight: "#ffffff",
             correctLevel: QRCode.CorrectLevel.H
@@ -1416,6 +1469,430 @@ function csmPrfl(unit, pos, csmNm) {
           });
           csmDiagImgLdr();
           return csmOpenView();
+        case 14:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Teelo</h1>
+                <p><b><i>Apprentice to the CosMarias</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>introduced 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000021</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000021`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
+        case 15:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Caelis</h1>
+                <p><b><i>Apprentice to the CosMarias</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>introduced 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000022</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000022`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
+        case 16:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Runoa</h1>
+                <p><b><i>Apprentice to the CosMarias</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>introduced 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000023</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000023`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
+        case 17:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Bevvie</h1>
+                <p><b><i>Apprentice to the CosMarias</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>introduced 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000024</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000024`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
+        case 18:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Bunny</h1>
+                <p><b><i>Apprentice to the CosMarias</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>introduced 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000025</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000025`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
+        case 19:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Keileen</h1>
+                <p><b><i>Apprentice to the CosMarias</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>introduced 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000026</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000026`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
+        case 20:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Haryu</h1>
+                <p><b><i>Apprentice to the CosMarias</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>introduced 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000027</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000027`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
+        case 21:
+          document.querySelector(".csmPrfGridView").innerHTML = `
+            <div class="csmPrfGrd1">
+              <div>
+                <img class="csmImg" src="" alt="">
+                <div style="width: 100%; height: calc(15rem * 0.03125);"></div>
+                <h1>Ingrid</h1>
+                <p><b><i>Apprentice to the CosMarias</i></b></p>
+                <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+                <p><i>introduced 30 Dec 2026</i></p>
+                <br>
+                <div class="csmSocials" style="display: none;">
+                  <i class="bi bi-flower1" title="V三人のマリア" onclick="{ window.open('/'); }"></i>
+                  <i class="bi bi-globe" title="website" onclick="{ window.open('https://thebelovedmoon.github.io'); }"></i>
+                  <i class="bi bi-twitter-x" title="X" onclick="{ window.open('https://x.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-facebook" title="facebook" onclick="{ window.open('https://web.facebook.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-instagram" title="instagram" onclick="{ window.open('https://instagram.com/themoon_follow'); }"></i>
+                  <i class="bi bi-threads" title="threads" onclick="{ window.open('https://threads.com/themoon_follow'); }"></i>
+                  <i class="bi bi-youtube" title="youtube" onclick="{ window.open('https://youtube.com/@thebelovedmoon'); }"></i>
+                  <i class="bi bi-twitch" title="twitch" onclick="{ window.open('https://twitch.tv/thebelovedmoon'); }"></i>
+                  <i class="bi bi-tiktok" title="tiktok" onclick="{ window.open('https://tiktok.com/@themoon_follow'); }"></i>
+                  <i class="bi bi-reddit" title="reddit" onclick="{ window.open('https://reddit.com/user/thebelovedmoon'); }"></i>
+                  <i class="bi bi-soundwave" title="soundcloud" onclick="{ window.open('https://soundcloud.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-github" title="github" onclick="{ window.open('https://github.com/thebelovedmoon'); }"></i>
+                  <i class="bi bi-envelope-at-fill" title="email" onclick="{ window.open('mailto:jelsa14018@gmail.com', '_self'); }"></i>
+                </div>
+              </div>
+            </div>
+            <div class="csmPrfGrd2">
+              <!--
+              <h2>CosMaria Spotlight</h2>
+              <span>info as of 15 Mar 2026</span>
+              <br>
+              <p>
+                tba
+              </p>
+              <div style="width: 100%; height: calc(15rem * 0.3125);"></div>
+              -->
+              <h2>certificate reference</h2>
+              <br>
+              <div class="csmPrfQR"></div>
+              <div style="width: 100%; height: calc(15rem * 0.0625);"></div>
+              <p>VTMCSM000000028</p>
+            </div>
+          `;
+          new QRCode(document.querySelector(".csmPrfQR"), {
+            text: `https://vtresmarias.github.io/cert?ref=VTMCSM000000028`,
+            colorDark: "#3d374c",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+          });
+          csmDiagImgLdr();
+          return csmOpenView();
         default: return event.stopPropagation();
       }
     default: return event.stopPropagation();
@@ -1458,7 +1935,7 @@ function csmPrfl(unit, pos, csmNm) {
 function collapsibleEnable() {
   let clspBtn = document.querySelectorAll(".clspBtn"),
     clspCont = document.querySelectorAll(".clspCont");
-  for (let clsp = 0; clsp < ((clspBtn.length * clspCont.length) / 2); clsp++) {
+  for (let clsp = 0; clsp < ((clspBtn.length * clspCont.length) / 3); clsp++) {
     clspBtn[clsp].onclick = () => {
       if (clspCont[clsp].style.maxHeight) { clspCont[clsp].setAttribute("style", `max-height: ${null};`); }
       else { clspCont[clsp].setAttribute("style", `max-height: ${clspCont[clsp].scrollHeight}px;`); }

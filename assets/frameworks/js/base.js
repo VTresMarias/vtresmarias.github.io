@@ -60,11 +60,3 @@ function navQuery() {
       return;
   }
 }
-
-function panelOpen() { document.querySelector("#mobileNav").setAttribute("style", "transform: initial;"); }
-function panelClose() { document.querySelector("#mobileNav").setAttribute("style", "transform: translateY(-15rem);"); }
-
-function navBtnHide(lbl) {
-  let format = ["desktop", "mobile"];
-  for (let v = 0; v < format.length; v++) { document.querySelector(`#btn-${lbl}-${format[v]}`).setAttribute("style", "display: none;"); }
-}
