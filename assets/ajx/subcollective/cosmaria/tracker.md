@@ -261,6 +261,7 @@ included goods:
 
 #### Shunni, the Fourth CosMaria💐
 
+- unveiled: 4 May 2024
 - ascended: 4 Jan 2026
 
 included goods:
@@ -269,6 +270,7 @@ included goods:
 
 #### Shira, the Sixth CosMaria💐
 
+- unveiled: 3 Dec 2025
 - ascended: 4 Jan 2026
 
 included goods:
